@@ -5,8 +5,8 @@ using UnityEngine.UI;
 
 public class ShowManager : MonoBehaviour
 {
-    [SerializeField] private GameObject VictoryLevelPanel;
-    [SerializeField] private GameObject LostlevelPanel;
+    public GameObject VictoryLevelPanel;
+    public GameObject LostlevelPanel;
     [SerializeField] private Button returnToLevelSelectButton;
     [SerializeField] private Button returnToLevelSelectButton2;
     [SerializeField] private Button nextLevelButton;
