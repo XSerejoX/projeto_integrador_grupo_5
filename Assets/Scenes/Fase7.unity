@@ -743,6 +743,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 182098657445198683, guid: 1ae361077610ce04c962b10b98319b83, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2636826797567625429, guid: 1ae361077610ce04c962b10b98319b83, type: 3}
       propertyPath: turnManager
       value: 
@@ -750,6 +754,14 @@ PrefabInstance:
     - target: {fileID: 6493328383861714885, guid: 1ae361077610ce04c962b10b98319b83, type: 3}
       propertyPath: m_Name
       value: RoundManagerReal
+      objectReference: {fileID: 0}
+    - target: {fileID: 7568894549165013969, guid: 1ae361077610ce04c962b10b98319b83, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8192752694881607817, guid: 1ae361077610ce04c962b10b98319b83, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -5290,6 +5302,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 81ef58fc002863b4cad8dcda065df7d7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerInventory
+  helper: 0
+  lHelper: 0
 --- !u!114 &547304562
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10758,10 +10772,10 @@ Camera:
   m_LensShift: {x: 0, y: 0}
   m_NormalizedViewPortRect:
     serializedVersion: 2
-    x: 0.27708334
+    x: 0.00052083336
     y: 0
-    width: 0.26532552
-    height: 0.26574072
+    width: 0.9984375
+    height: 1
   near clip plane: 0.3
   far clip plane: 1000
   field of view: 34

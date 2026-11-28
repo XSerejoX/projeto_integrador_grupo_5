@@ -7092,6 +7092,51 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1792613733}
   m_CullTransparentMesh: 1
+--- !u!1 &1799278020
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1799278021}
+  - component: {fileID: 1799278022}
+  m_Layer: 0
+  m_Name: GameManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1799278021
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1799278020}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.06581, y: -0.05846, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1799278022
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1799278020}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 66f011d60a493e3468b8b6c259979f73, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  _estrelasQuantia: 
 --- !u!1 &1826074552
 GameObject:
   m_ObjectHideFlags: 0
@@ -7829,7 +7874,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 805247719391063079, guid: 99eb1b2767648bf49b3093b768d74120, type: 3}
       propertyPath: m_text
-      value: "According to the boss, this used to be a military outpost during the Hamburger War\u2014thank goodness they cleared all the mines."
+      value: "According to the boss, the MiniPizzerias change every night; I just hope they don\u2019t start coming up with things like explosive landmines and the like."
+      objectReference: {fileID: 0}
+    - target: {fileID: 805247719391063079, guid: 99eb1b2767648bf49b3093b768d74120, type: 3}
+      propertyPath: m_enableAutoSizing
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 864928838045551128, guid: 99eb1b2767648bf49b3093b768d74120, type: 3}
       propertyPath: m_Name
@@ -8632,6 +8681,11 @@ MonoBehaviour:
   mainMenu: {fileID: 682879611}
   levelPanel: {fileID: 2028651891}
   levelLoader: {fileID: 130334253}
+  _estrelasImagens: []
+  _spriteEstrelas:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
 --- !u!1001 &2036095135
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -9030,3 +9084,4 @@ SceneRoots:
   - {fileID: 946175077}
   - {fileID: 1189854556}
   - {fileID: 1849229781}
+  - {fileID: 1799278021}

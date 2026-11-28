@@ -8,11 +8,14 @@ public class LevelMenu : MonoBehaviour
 {
     private const string OpenLevelSelectKey = "OpenLevelSelect";
 
+    private AllManager _gerenciadorTotal;
     public Button[] buttons;
     public GameObject levelButtons;
     [SerializeField] private GameObject mainMenu;
     [SerializeField] private GameObject levelPanel;
     [SerializeField] private LevelLoader levelLoader;
+    public Image[] _estrelasImagens;
+    public Sprite[] _spriteEstrelas = new Sprite[3];
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.BeforeSceneLoad)]
     private static void RegisterSceneLoadedHandler()
@@ -21,6 +24,24 @@ public class LevelMenu : MonoBehaviour
         SceneManager.sceneLoaded += HandleSceneLoaded;
     }
 
+
+    private void Start()
+    {
+        _gerenciadorTotal = FindAnyObjectByType<AllManager>();
+        AtualizarEstrelas();
+    }
+
+    void AtualizarEstrelas()
+    {
+        int nivelAtual = 0;
+
+        foreach(Image imagem in _estrelasImagens)
+        {
+            imagem.sprite = _spriteEstrelas[_gerenciadorTotal._estrelasQuantia[nivelAtual] -1];
+            nivelAtual++;
+        }
+
+    }
     private static void HandleSceneLoaded(Scene scene, LoadSceneMode mode)
     {
         if (PlayerPrefs.GetInt(OpenLevelSelectKey, 0) != 1)

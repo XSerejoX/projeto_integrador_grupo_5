@@ -5,6 +5,7 @@ public class NewPlayerController : PlayerType
 {
     private InputActions inputActions;
 
+
     [SerializeField] private Animator animator;
 
     private static readonly int DirX = Animator.StringToHash("DirX");
@@ -105,7 +106,7 @@ public class NewPlayerController : PlayerType
     }
 
 
-    private bool HandleMovement(Vector2Int direction, int steps)
+    public bool HandleMovement(Vector2Int direction, int steps)
     {
         int moved = 0;
         for (int i = 0; i < steps; i++)

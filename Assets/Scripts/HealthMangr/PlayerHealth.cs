@@ -4,6 +4,7 @@ public class PlayerHealth : MonoBehaviour, IDamageable
 {
     public int maxHealth = 1;
     private int currentHealth;
+ 
 
     public int damageAmount = 1; // temporariamente 1, porque tem 1 inimgo
     
@@ -13,6 +14,7 @@ public class PlayerHealth : MonoBehaviour, IDamageable
     private static readonly int DeathY = Animator.StringToHash("DeathY");
     private static readonly int IsDead = Animator.StringToHash("IsDead");
 
+   
     void Awake()
     {
         currentHealth = maxHealth;

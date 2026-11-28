@@ -2964,6 +2964,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f5070be357fe9844dad192d7ae72c497, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  _falas:
+  - 
+  _personagens:
+  - {fileID: 0}
+  _personagensL:
+  - {fileID: 0}
+  _imagensTuto:
+  - {fileID: 0}
+  _caixadeTexto: {fileID: 0}
+  _caixaImagem: {fileID: 0}
+  _caixaPersonagensL: {fileID: 0}
+  _caixaPersonagens: {fileID: 0}
+  playerController: {fileID: 0}
 --- !u!1001 &185436409
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -8394,9 +8407,17 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6336890972088933297, guid: 1ae361077610ce04c962b10b98319b83, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 28.7
+      objectReference: {fileID: 0}
     - target: {fileID: 6493328383861714885, guid: 1ae361077610ce04c962b10b98319b83, type: 3}
       propertyPath: m_Name
       value: RoundManagerReal
+      objectReference: {fileID: 0}
+    - target: {fileID: 7568894549165013969, guid: 1ae361077610ce04c962b10b98319b83, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -13015,6 +13036,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 81ef58fc002863b4cad8dcda065df7d7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerInventory
+  helper: 0
+  lHelper: 0
 --- !u!114 &1784617814
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -14069,10 +14092,10 @@ Camera:
   m_LensShift: {x: 0, y: 0}
   m_NormalizedViewPortRect:
     serializedVersion: 2
-    x: 0.27708334
+    x: 0.1453125
     y: 0
-    width: 0.26532552
-    height: 0.26574072
+    width: 0.3919792
+    height: 0.39259258
   near clip plane: 0.3
   far clip plane: 1000
   field of view: 34
