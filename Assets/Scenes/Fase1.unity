@@ -475,6 +475,55 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!1 &44202049
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 44202051}
+  - component: {fileID: 44202050}
+  m_Layer: 0
+  m_Name: AudioControl
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &44202050
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 44202049}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15837ea3ccda1314db134ef50d3cf845, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AudioControl
+  _sliderM: {fileID: 1376535289}
+  _sliderSFX: {fileID: 254778988}
+  _mixer: {fileID: 24100000, guid: 0cda8d21c8ea13841878d18291492d6c, type: 2}
+  _textoMusic: {fileID: 441796275}
+  _textoSFX: {fileID: 1286647316}
+--- !u!4 &44202051
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 44202049}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 7.32457, y: 2.64705, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &49902721
 GameObject:
   m_ObjectHideFlags: 0
@@ -13414,8 +13463,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 977c4fa2224832f42b823828422ceffb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  _invent: {fileID: 1747448946}
-  _moneyCounter: 0
 --- !u!4 &1536973296
 Transform:
   m_ObjectHideFlags: 0
@@ -18022,9 +18069,9 @@ Camera:
   m_NormalizedViewPortRect:
     serializedVersion: 2
     x: 0
-    y: 0
+    y: 0.018480493
     width: 1
-    height: 1
+    height: 0.9613327
   near clip plane: 0.3
   far clip plane: 1000
   field of view: 34
@@ -20976,3 +21023,4 @@ SceneRoots:
   - {fileID: 7141802367747139948}
   - {fileID: 1514995237}
   - {fileID: 1536973296}
+  - {fileID: 44202051}

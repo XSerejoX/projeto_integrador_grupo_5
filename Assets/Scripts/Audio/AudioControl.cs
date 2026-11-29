@@ -11,11 +11,9 @@ public class AudioControl : MonoBehaviour
     [SerializeField] private TextMeshProUGUI _textoSFX;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    void Awake()
     {
         //LoadVolume();
-        _sliderM = GetComponent<Slider>();
-        _sliderSFX = GetComponent<Slider>();
         MudarSomMusic();
         MudarSomSFX();
 
@@ -24,7 +22,8 @@ public class AudioControl : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        
+      MudarSomMusic();
+      MudarSomSFX();  
     }
 
     public void MudarSomMusic()
