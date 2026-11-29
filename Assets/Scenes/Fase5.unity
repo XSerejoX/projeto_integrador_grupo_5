@@ -4108,7 +4108,7 @@ PrefabInstance:
       objectReference: {fileID: 1747448945}
     - target: {fileID: 8730728369423909685, guid: 05f0934e1740f9843818911450abbca8, type: 3}
       propertyPath: _falas.Array.size
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 8730728369423909685, guid: 05f0934e1740f9843818911450abbca8, type: 3}
       propertyPath: '_falas.Array.data[0]'
@@ -4116,19 +4116,23 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8730728369423909685, guid: 05f0934e1740f9843818911450abbca8, type: 3}
       propertyPath: '_falas.Array.data[1]'
+      value: He can be a little explosive when he can't walk in the same pattern all the time.
+      objectReference: {fileID: 0}
+    - target: {fileID: 8730728369423909685, guid: 05f0934e1740f9843818911450abbca8, type: 3}
+      propertyPath: '_falas.Array.data[2]'
       value: "Well, anyway... you\u2019re paid for this, so... good luck."
       objectReference: {fileID: 0}
     - target: {fileID: 8730728369423909685, guid: 05f0934e1740f9843818911450abbca8, type: 3}
       propertyPath: _imagensTuto.Array.size
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 8730728369423909685, guid: 05f0934e1740f9843818911450abbca8, type: 3}
       propertyPath: _personagens.Array.size
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 8730728369423909685, guid: 05f0934e1740f9843818911450abbca8, type: 3}
       propertyPath: _personagensL.Array.size
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 8730728369423909685, guid: 05f0934e1740f9843818911450abbca8, type: 3}
       propertyPath: '_personagens.Array.data[0]'
@@ -15199,7 +15203,7 @@ Camera:
   m_LensShift: {x: 0, y: 0}
   m_NormalizedViewPortRect:
     serializedVersion: 2
-    x: 0.1453125
+    x: 0.14479168
     y: 0
     width: 0.3919792
     height: 0.39259258

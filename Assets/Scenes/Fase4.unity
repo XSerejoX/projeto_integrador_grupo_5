@@ -16555,10 +16555,10 @@ Camera:
   m_LensShift: {x: 0, y: 0}
   m_NormalizedViewPortRect:
     serializedVersion: 2
-    x: 0.1453125
+    x: 0
     y: 0
-    width: 0.3919792
-    height: 0.39259258
+    width: 1
+    height: 1
   near clip plane: 0.3
   far clip plane: 1000
   field of view: 34
@@ -18635,6 +18635,10 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
+    - target: {fileID: 6949499659714533315, guid: 4a46bdaee3fa0154590349bd36b48b0b, type: 3}
+      propertyPath: player
+      value: 
+      objectReference: {fileID: 1747448945}
     - target: {fileID: 8063784232739850008, guid: 4a46bdaee3fa0154590349bd36b48b0b, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
       value: 1

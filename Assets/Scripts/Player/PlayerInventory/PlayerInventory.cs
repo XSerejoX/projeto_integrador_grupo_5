@@ -2,6 +2,8 @@ using UnityEngine;
 
 public class PlayerInventory : MonoBehaviour
 {
+
+    //private AllManager _manager;
     public int RawPizzaCount { get; private set; }
     public int BakedPizzaCount { get; private set; }
     public int CoinCount { get; private set; }
