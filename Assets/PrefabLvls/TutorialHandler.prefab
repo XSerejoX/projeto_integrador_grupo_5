@@ -316,7 +316,7 @@ MonoBehaviour:
   m_text: 
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: b7ae09264f60aae4aab3438a9246fc40, type: 2}
-  m_sharedMaterial: {fileID: 6825405790845833410, guid: b7ae09264f60aae4aab3438a9246fc40, type: 2}
+  m_sharedMaterial: {fileID: 2100000, guid: 75444e1f483d5d340bad5a6db785a683, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -448,6 +448,7 @@ MonoBehaviour:
   - Finally, your notebook will record how long it took you to make the delivery and how long it takes for a pizza to be ready!
   - "Your little version can only do one thing at a time, so be careful with your choices, and the little oven can only hold one pizza at a time\u2014but all you have to do is stay in one of the adjacent squares in the same column or row as it! (Yes, she can't put the pizza in and take it out at the same time.)"
   - 'Oh, and here''s a tip: don''t put your hand in the MiniPizzaria... it was a pain having to find a hand-reconstruction surgeon for the last employee'
+  _tocarAnimacao: 00000000000000000000000000y
   _personagens:
   - {fileID: -1508024900635237690, guid: cde035469a8ec1d4e873c18fae54f04d, type: 3}
   - {fileID: -1508024900635237690, guid: cde035469a8ec1d4e873c18fae54f04d, type: 3}
@@ -496,6 +497,7 @@ MonoBehaviour:
   _caixaPersonagensL: {fileID: 7158488842574137243}
   _caixaPersonagens: {fileID: 6893466007024738726}
   playerController: {fileID: 0}
+  animation: {fileID: 0}
 --- !u!1 &3981823075487660047
 GameObject:
   m_ObjectHideFlags: 0

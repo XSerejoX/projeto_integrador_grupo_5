@@ -9,6 +9,7 @@ public class PlayerInventory : MonoBehaviour
     public int CoinCount { get; private set; }
     public int helper = 0;
     public int lHelper = 0;
+ 
 
     public void AddRawPizza() 
     { 

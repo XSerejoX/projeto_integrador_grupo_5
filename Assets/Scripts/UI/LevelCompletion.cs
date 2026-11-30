@@ -8,6 +8,7 @@ public class LevelCompletion : MonoBehaviour
     [SerializeField] private ShowManager sManager;
     private AllManager localManager;
     private int starCount = 0;
+    [SerializeField] private int levelID;
 
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -16,7 +17,7 @@ public class LevelCompletion : MonoBehaviour
         localManager = FindAnyObjectByType<AllManager>();
     }
 
-    private void EndingPlay()
+    public void EndingPlay()
     {
         //Se o jogador conseguir o painel de vitoria
         if (sManager.VictoryLevelPanel.activeSelf == true)
@@ -40,7 +41,13 @@ public class LevelCompletion : MonoBehaviour
         }
 
         //Salva a queantidade de estrelas ganhas nessa fase
-        //calManager._estrelasQuantia[starCount];
+        if(starCount > localManager._estrelasQuantia[levelID])
+        {
+            localManager._estrelasQuantia[levelID] = starCount;
+            localManager._money += plInvent.CoinCount;
+        }
+
+        print("Salvei o nivel " + levelID + " em " + starCount + " estrelas");
 
     }
 

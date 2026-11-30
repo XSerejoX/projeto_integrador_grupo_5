@@ -1,0 +1,587 @@
+fileFormatVersion: 2
+guid: 8755762af9d280843a5f17753bc30268
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6183432918128294322
+    second: Glow 1_0
+  - first:
+      213: 3458496531998538078
+    second: Glow 1_1
+  - first:
+      213: -5355930275375210353
+    second: Glow 1_2
+  - first:
+      213: 2662039252523162521
+    second: Glow 1_3
+  - first:
+      213: -6757369595762048462
+    second: Glow 1_4
+  - first:
+      213: -6111849805940577542
+    second: Glow 1_5
+  - first:
+      213: -431045572735126357
+    second: Glow 1_6
+  - first:
+      213: -7573408496712081140
+    second: Glow 1_7
+  - first:
+      213: 8359830450494961329
+    second: Glow 1_8
+  - first:
+      213: 4056603214016270713
+    second: Glow 1_9
+  - first:
+      213: 3701403497168460780
+    second: Glow 1_10
+  - first:
+      213: -3266023611315250571
+    second: Glow 1_11
+  - first:
+      213: 2032162231916009566
+    second: Glow 1_12
+  - first:
+      213: -8010459253450106082
+    second: Glow 1_13
+  - first:
+      213: -899991669762186432
+    second: Glow 1_14
+  - first:
+      213: 6032470595708236019
+    second: Glow 1_15
+  - first:
+      213: 7949788929578290442
+    second: Glow 1_16
+  - first:
+      213: 4960155913145314033
+    second: Glow 1_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Glow 1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1368
+        width: 53
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b97e715a77ffc550800000000000000
+      internalID: 6183432918128294322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glow 1_1
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 1198
+        width: 195
+        height: 254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5971be954c0fff20800000000000000
+      internalID: 3458496531998538078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glow 1_2
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 1368
+        width: 134
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f80208e9ac9eba5b0800000000000000
+      internalID: -5355930275375210353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glow 1_3
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 1358
+        width: 134
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99b1ac8989671f420800000000000000
+      internalID: 2662039252523162521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glow 1_4
+      rect:
+        serializedVersion: 2
+        x: 1468
+        y: 1368
+        width: 105
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 232049c97200932a0800000000000000
+      internalID: -6757369595762048462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glow 1_5
+      rect:
+        serializedVersion: 2
+        x: 1577
+        y: 1368
+        width: 75
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afa2f54cbf85e2ba0800000000000000
+      internalID: -6111849805940577542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glow 1_6
+      rect:
+        serializedVersion: 2
+        x: 1698
+        y: 1318
+        width: 184
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba43e1bd55e940af0800000000000000
+      internalID: -431045572735126357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glow 1_7
+      rect:
+        serializedVersion: 2
+        x: 2328
+        y: 1338
+        width: 434
+        height: 274
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c012d8e0919d5e690800000000000000
+      internalID: -7573408496712081140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glow 1_8
+      rect:
+        serializedVersion: 2
+        x: 2328
+        y: 1138
+        width: 194
+        height: 274
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b6fe30a085140470800000000000000
+      internalID: 8359830450494961329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glow 1_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1178
+        width: 62
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 971d52e5123fb4830800000000000000
+      internalID: 4056603214016270713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glow 1_10
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 1198
+        width: 154
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceb5d1baed60e5330800000000000000
+      internalID: 3701403497168460780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glow 1_11
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 1188
+        width: 154
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57a148364d0cca2d0800000000000000
+      internalID: -3266023611315250571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glow 1_12
+      rect:
+        serializedVersion: 2
+        x: 1478
+        y: 1188
+        width: 205
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e58915778c0b33c10800000000000000
+      internalID: 2032162231916009566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glow 1_13
+      rect:
+        serializedVersion: 2
+        x: 1678
+        y: 1178
+        width: 194
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1b9d5e00c125d090800000000000000
+      internalID: -8010459253450106082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glow 1_14
+      rect:
+        serializedVersion: 2
+        x: 2528
+        y: 1197
+        width: 134
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 043a30f38569283f0800000000000000
+      internalID: -899991669762186432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glow 1_15
+      rect:
+        serializedVersion: 2
+        x: 2348
+        y: 877
+        width: 264
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f0bd2f9b04a7b350800000000000000
+      internalID: 6032470595708236019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glow 1_16
+      rect:
+        serializedVersion: 2
+        x: 2508
+        y: 1018
+        width: 214
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0dc8d269e2535e60800000000000000
+      internalID: 7949788929578290442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glow 1_17
+      rect:
+        serializedVersion: 2
+        x: 2638
+        y: 948
+        width: 94
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fa6491e58306d440800000000000000
+      internalID: 4960155913145314033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Glow 1_0: 6183432918128294322
+      Glow 1_1: 3458496531998538078
+      Glow 1_10: 3701403497168460780
+      Glow 1_11: -3266023611315250571
+      Glow 1_12: 2032162231916009566
+      Glow 1_13: -8010459253450106082
+      Glow 1_14: -899991669762186432
+      Glow 1_15: 6032470595708236019
+      Glow 1_16: 7949788929578290442
+      Glow 1_17: 4960155913145314033
+      Glow 1_2: -5355930275375210353
+      Glow 1_3: 2662039252523162521
+      Glow 1_4: -6757369595762048462
+      Glow 1_5: -6111849805940577542
+      Glow 1_6: -431045572735126357
+      Glow 1_7: -7573408496712081140
+      Glow 1_8: 8359830450494961329
+      Glow 1_9: 4056603214016270713
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

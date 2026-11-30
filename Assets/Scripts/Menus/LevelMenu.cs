@@ -3,6 +3,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
+using Unity.VisualScripting;
 
 public class LevelMenu : MonoBehaviour
 {
@@ -14,8 +15,8 @@ public class LevelMenu : MonoBehaviour
     [SerializeField] private GameObject mainMenu;
     [SerializeField] private GameObject levelPanel;
     [SerializeField] private LevelLoader levelLoader;
-    public Image[] _estrelasImagens;
-    public Sprite[] _spriteEstrelas = new Sprite[3];
+    public GameObject[] _containerEstrelasLevels;
+    public Sprite _spriteEstrelaAtiva;
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.BeforeSceneLoad)]
     private static void RegisterSceneLoadedHandler()
@@ -35,9 +36,23 @@ public class LevelMenu : MonoBehaviour
     {
         int nivelAtual = 0;
 
-        foreach(Image imagem in _estrelasImagens)
+        // Acessamos cada um dos painéis de estrelas (cada level)
+        foreach(GameObject painel in _containerEstrelasLevels)
         {
-            imagem.sprite = _spriteEstrelas[_gerenciadorTotal._estrelasQuantia[nivelAtual] -1];
+            // Pegamos todos os indicadores do painel atual
+            Image[] indicadoresEstrelasDoNivel = painel.GetComponentsInChildren<Image>();
+            print("Quantia estrelas do level " + nivelAtual + " no gerenciador " + _gerenciadorTotal.gameObject.name + ": " + _gerenciadorTotal._estrelasQuantia[nivelAtual]);
+
+            // Para cada estrela que eu possuir neste nivel de acordo com o gerenciador
+            for(int indicadorEstrelaAtual = 1; indicadorEstrelaAtual <= _gerenciadorTotal._estrelasQuantia[nivelAtual]; indicadorEstrelaAtual++)
+            {
+                print("Atualizando estrela " + indicadorEstrelaAtual + " objeto " + indicadoresEstrelasDoNivel[indicadorEstrelaAtual]);
+
+                // Ativo a estrela
+                indicadoresEstrelasDoNivel[indicadorEstrelaAtual].sprite = _spriteEstrelaAtiva;
+
+            }
+
             nivelAtual++;
         }
 
