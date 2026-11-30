@@ -11665,10 +11665,10 @@ Camera:
   m_LensShift: {x: 0, y: 0}
   m_NormalizedViewPortRect:
     serializedVersion: 2
-    x: 0.1453125
+    x: 0.00078125
     y: 0
-    width: 0.3919792
-    height: 0.39259258
+    width: 0.9984375
+    height: 1
   near clip plane: 0.3
   far clip plane: 1000
   field of view: 34
@@ -11809,6 +11809,90 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!1001 &1973793488
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 221122634879837837, guid: b2a169fe688f6a44a941486bc983a632, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 1640.6459
+      objectReference: {fileID: 0}
+    - target: {fileID: 221122634879837837, guid: b2a169fe688f6a44a941486bc983a632, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 661.16016
+      objectReference: {fileID: 0}
+    - target: {fileID: 221122634879837837, guid: b2a169fe688f6a44a941486bc983a632, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 221122634879837837, guid: b2a169fe688f6a44a941486bc983a632, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 221122634879837837, guid: b2a169fe688f6a44a941486bc983a632, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 221122634879837837, guid: b2a169fe688f6a44a941486bc983a632, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 221122634879837837, guid: b2a169fe688f6a44a941486bc983a632, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 221122634879837837, guid: b2a169fe688f6a44a941486bc983a632, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 221122634879837837, guid: b2a169fe688f6a44a941486bc983a632, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 221122634879837837, guid: b2a169fe688f6a44a941486bc983a632, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3645533076535367118, guid: b2a169fe688f6a44a941486bc983a632, type: 3}
+      propertyPath: m_Name
+      value: LevelCompletion
+      objectReference: {fileID: 0}
+    - target: {fileID: 7610763248573749633, guid: b2a169fe688f6a44a941486bc983a632, type: 3}
+      propertyPath: levelID
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 7610763248573749633, guid: b2a169fe688f6a44a941486bc983a632, type: 3}
+      propertyPath: plInvent
+      value: 
+      objectReference: {fileID: 1088920676}
+    - target: {fileID: 7610763248573749633, guid: b2a169fe688f6a44a941486bc983a632, type: 3}
+      propertyPath: sManager
+      value: 
+      objectReference: {fileID: 7141802367747139949}
+    - target: {fileID: 7610763248573749633, guid: b2a169fe688f6a44a941486bc983a632, type: 3}
+      propertyPath: plControl
+      value: 
+      objectReference: {fileID: 1088920673}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: b2a169fe688f6a44a941486bc983a632, type: 3}
+--- !u!114 &1973793489 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7610763248573749633, guid: b2a169fe688f6a44a941486bc983a632, type: 3}
+  m_PrefabInstance: {fileID: 1973793488}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 646c3a49fdeb5874cb77d6b24d7249c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
 --- !u!1 &2016295187
 GameObject:
   m_ObjectHideFlags: 0
@@ -13152,6 +13236,10 @@ PrefabInstance:
       propertyPath: turnCounter
       value: 
       objectReference: {fileID: 1896540168}
+    - target: {fileID: 1597535318464964164, guid: 8926ac7e8938e494c9704b48a9aee90c, type: 3}
+      propertyPath: _levelCompletion
+      value: 
+      objectReference: {fileID: 1973793489}
     - target: {fileID: 7516700250201053245, guid: 8926ac7e8938e494c9704b48a9aee90c, type: 3}
       propertyPath: m_Name
       value: GameEnder
@@ -13303,3 +13391,4 @@ SceneRoots:
   - {fileID: 371986023}
   - {fileID: 2823553818051110988}
   - {fileID: 7141802367747139948}
+  - {fileID: 1973793488}

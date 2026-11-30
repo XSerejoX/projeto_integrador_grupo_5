@@ -7,7 +7,7 @@ public class TutorialManager : MonoBehaviour
     //Lista das falas
     [SerializeField] string[] _falas = new string[1];
 
-    //[SerializeField] List<bool> _tocarAnimacao = new List<bool>();
+    [SerializeField] bool[] _tocarAnimacao = new bool[13];
 
     //Lista de personagens
     [SerializeField] Sprite[] _personagens = new Sprite[1];
@@ -29,7 +29,7 @@ public class TutorialManager : MonoBehaviour
     //Caixa de imagens dos personagensL
     [SerializeField] private Image _caixaPersonagens;
     [SerializeField] private NewPlayerController playerController;
-    private Animator animation;
+    [SerializeField] private Animator animation;
 
     //Numero de memoria das falas
 
@@ -72,25 +72,23 @@ public class TutorialManager : MonoBehaviour
             //Confirmamos se Imagem Personagem2 tem uma imagem
             if (_personagensL[_falaAtual] != null)
             {
-                _caixaPersonagensL.enabled = true;
+                _caixaPersonagensL.gameObject.SetActive(true);
                 _caixaPersonagensL.sprite = _personagensL[_falaAtual];
 
                 //Se nao tiver
             }
             else
             {
-                _caixaPersonagensL.enabled = false;
+                _caixaPersonagensL.gameObject.SetActive(false);
             }
 
 
-            // if(_tocarAnimacao[_falaAtual] != false)
-            //  {
-            // Animator animation = _caixaPersonagensL.GetComponent<Animator>();
-            //animation.enabled = true;
-            // } else
-            // {
-            // animation.enabled = false;
-            // }
+            if (_tocarAnimacao[_falaAtual] != false)
+            {
+                Animator animation = _caixaPersonagensL.GetComponent<Animator>();
+                animation.SetTrigger("Anim");
+            }
+
 
             //Confirmamos se Imagem Tuto tem uma imagem
             if (_imagensTuto[_falaAtual] != null)

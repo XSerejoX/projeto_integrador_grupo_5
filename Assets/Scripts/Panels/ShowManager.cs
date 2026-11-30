@@ -16,6 +16,7 @@ public class ShowManager : MonoBehaviour
     [SerializeField] private TMP_Text uiScoreText;
     [SerializeField] private TurnCounter turnCounter;
     [SerializeField] private int sceneAfterLastLevel = 0;
+    [SerializeField] private LevelCompletion _levelCompletion;
 
     public int turns;
 
@@ -41,6 +42,7 @@ public class ShowManager : MonoBehaviour
         {
             restartButton.gameObject.SetActive(false);
         }
+        _levelCompletion = FindAnyObjectByType<LevelCompletion>();
 
     }
 
@@ -86,6 +88,8 @@ public class ShowManager : MonoBehaviour
         {
             restartButton.gameObject.SetActive(true);
         }
+
+        _levelCompletion.EndingPlay();
 
     }
 
