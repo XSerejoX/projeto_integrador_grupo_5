@@ -56,7 +56,7 @@ public class StoreManager : MonoBehaviour
         _textNameChar.text = _names[idxPerson];
         print("Numero: " + sPersona);
 
-        if (sPersona != -1)
+        if (sPersona != 1)
         {
             _buttonSelect.gameObject.SetActive(false);
             _buttonCostsMoney.gameObject.SetActive(true);
