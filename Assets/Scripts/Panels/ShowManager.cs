@@ -2,6 +2,7 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
+using Unity.VisualScripting;
 
 public class ShowManager : MonoBehaviour
 {
@@ -17,8 +18,17 @@ public class ShowManager : MonoBehaviour
     [SerializeField] private TurnCounter turnCounter;
     [SerializeField] private int sceneAfterLastLevel = 0;
     [SerializeField] private LevelCompletion _levelCompletion;
+    [SerializeField] private Image[] indicadoresEstrelasDoNivel = new Image[3];
+    [SerializeField] private int indexLvl;
+    private AllManager _gerenciadorTotal;
+    public Sprite _spriteEstrelaAtiva;
 
     public int turns;
+
+    private void Start()
+    {
+        _gerenciadorTotal = FindAnyObjectByType<AllManager>();
+    }
 
     private void Awake()
     {
@@ -91,6 +101,20 @@ public class ShowManager : MonoBehaviour
 
         _levelCompletion.EndingPlay();
 
+        starsLoad();
+
+    }
+
+
+    public void starsLoad()
+    {
+        for (int indicadorEstrelaAtual = 0; indicadorEstrelaAtual <= _gerenciadorTotal._estrelasQuantia[indexLvl]; indicadorEstrelaAtual++)
+        {
+
+            // Ativo a estrela
+            indicadoresEstrelasDoNivel[indicadorEstrelaAtual].sprite = _spriteEstrelaAtiva;
+
+        }
     }
 
     public void ShowInLosing()

@@ -1471,14 +1471,16 @@ MonoBehaviour:
   _textNameChar: {fileID: 1660516285}
   _names:
   - Gobrina
-  - Gobrina_Robot
-  - Demoninho
-  - Joker
+  - Botijas
+  - Nordic
+  - Oni
+  - Space Traveller
   _persona:
   - {fileID: -7592028751514717303, guid: df8995e00822cb24c83c91496814861a, type: 3}
-  - {fileID: 881217784882006766, guid: d4e6aa77ea748124db611bdfc61f5dcc, type: 3}
-  - {fileID: -6940207577457665183, guid: 90d7f23b1c3e66849a550c8384a9b710, type: 3}
-  - {fileID: 993122526, guid: c35ac76bf4d6e52498422e3fd9dfe7e4, type: 3}
+  - {fileID: 5759129598146875567, guid: 2c3978860d7b27d4aaec4f23570866a3, type: 3}
+  - {fileID: -6292802715269957681, guid: 88466572cc599f946b12f702d4efdaac, type: 3}
+  - {fileID: -6539452930647371492, guid: c5131cd9b0808d74db22db4f0e3b75d3, type: 3}
+  - {fileID: 7194769557990841438, guid: d757a6efdaa4bb3459b8a9ccc99f5e6f, type: 3}
   _skinImagem: {fileID: 2059601433}
   _buttonSelect: {fileID: 1140116898}
   _buttonCostsMoney: {fileID: 456908687}
@@ -9323,8 +9325,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 128}
-  m_SizeDelta: {x: 200, y: 50}
+  m_AnchoredPosition: {x: -2.7269, y: 113.15367}
+  m_SizeDelta: {x: 256.3555, y: 79.6927}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1660516285
 MonoBehaviour:
@@ -9373,8 +9375,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 36
-  m_fontSizeBase: 36
+  m_fontSize: 28
+  m_fontSizeBase: 28
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18

@@ -13,7 +13,7 @@ public class StoreManager : MonoBehaviour
     [SerializeField] private Image _skinImagem;
     [SerializeField] private Button _buttonSelect;
     [SerializeField] private Button _buttonCostsMoney;
-    private int selector = 0;
+    private int selector = 1;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -28,10 +28,9 @@ public class StoreManager : MonoBehaviour
     public void NextOption()
     {
         selector++;
-
         if (selector > _persona.Length)
         {
-            selector = 0;
+            selector = 1;
         }
 
         Updatepersona(selector);
@@ -41,7 +40,7 @@ public class StoreManager : MonoBehaviour
     {
         selector--;
 
-        if(selector < 0)
+        if (selector <= 0)
         {
             selector = _persona.Length;
         }
@@ -52,15 +51,17 @@ public class StoreManager : MonoBehaviour
 
     private void Updatepersona(int sPersona)
     {
-       _skinImagem.sprite = _persona[sPersona -1];
-        _textNameChar.text = _names[sPersona - 1];
+        var idxPerson = sPersona - 1;
+        _skinImagem.sprite = _persona[idxPerson];
+        _textNameChar.text = _names[idxPerson];
         print("Numero: " + sPersona);
 
-        if(sPersona != -1)
+        if (sPersona != -1)
         {
             _buttonSelect.gameObject.SetActive(false);
             _buttonCostsMoney.gameObject.SetActive(true);
-        } else
+        }
+        else
         {
             _buttonSelect.gameObject.SetActive(true);
             _buttonCostsMoney.gameObject.SetActive(false);
@@ -77,6 +78,6 @@ public class StoreManager : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        
+
     }
 }
