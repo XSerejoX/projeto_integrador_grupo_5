@@ -17662,10 +17662,10 @@ Camera:
   m_LensShift: {x: 0, y: 0}
   m_NormalizedViewPortRect:
     serializedVersion: 2
-    x: 0.00078125
+    x: 0.14296876
     y: 0
-    width: 0.9984375
-    height: 1
+    width: 0.32587892
+    height: 0.3263889
   near clip plane: 0.3
   far clip plane: 1000
   field of view: 34
@@ -20430,6 +20430,10 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
       value: 2
       objectReference: {fileID: 0}
+    - target: {fileID: 1474959967175596154, guid: 8926ac7e8938e494c9704b48a9aee90c, type: 3}
+      propertyPath: m_PreserveAspect
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 1597535318464964164, guid: 8926ac7e8938e494c9704b48a9aee90c, type: 3}
       propertyPath: turnCounter
       value: 
@@ -20438,6 +20442,22 @@ PrefabInstance:
       propertyPath: _levelCompletion
       value: 
       objectReference: {fileID: 618136462771306796}
+    - target: {fileID: 4720838675845155500, guid: 8926ac7e8938e494c9704b48a9aee90c, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6430184451964818400, guid: 8926ac7e8938e494c9704b48a9aee90c, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 150
+      objectReference: {fileID: 0}
+    - target: {fileID: 6430184451964818400, guid: 8926ac7e8938e494c9704b48a9aee90c, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 160
+      objectReference: {fileID: 0}
+    - target: {fileID: 6430184451964818400, guid: 8926ac7e8938e494c9704b48a9aee90c, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 387
+      objectReference: {fileID: 0}
     - target: {fileID: 7516700250201053245, guid: 8926ac7e8938e494c9704b48a9aee90c, type: 3}
       propertyPath: m_Name
       value: GameEnder

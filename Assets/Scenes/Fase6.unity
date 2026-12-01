@@ -3617,6 +3617,8 @@ MonoBehaviour:
   dash: {fileID: 8300000, guid: 60d71ff9e04e10640b208e3ecb8eaf72, type: 3}
   vitoria: {fileID: 8300000, guid: 049ea260c4fb791458445fc5f024867c, type: 3}
   gobrinaSofreDano: {fileID: 8300000, guid: 269e756e584a7e4468ee8dc66d124084, type: 3}
+  quack: {fileID: 0}
+  hitLogo: {fileID: 0}
 --- !u!1 &318444926
 GameObject:
   m_ObjectHideFlags: 0
@@ -14189,10 +14191,10 @@ Camera:
   m_LensShift: {x: 0, y: 0}
   m_NormalizedViewPortRect:
     serializedVersion: 2
-    x: 0.00078125
+    x: 0.14296876
     y: 0
-    width: 0.9984375
-    height: 1
+    width: 0.32587892
+    height: 0.3263889
   near clip plane: 0.3
   far clip plane: 1000
   field of view: 34
@@ -16249,6 +16251,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 413521237332498842, guid: 8926ac7e8938e494c9704b48a9aee90c, type: 3}
+      propertyPath: m_text
+      value: Maze with hourly rates
+      objectReference: {fileID: 0}
+    - target: {fileID: 413521237332498842, guid: 8926ac7e8938e494c9704b48a9aee90c, type: 3}
+      propertyPath: m_fontSize
+      value: 18
+      objectReference: {fileID: 0}
+    - target: {fileID: 1597535318464964164, guid: 8926ac7e8938e494c9704b48a9aee90c, type: 3}
+      propertyPath: indexLvl
+      value: 5
+      objectReference: {fileID: 0}
     - target: {fileID: 1597535318464964164, guid: 8926ac7e8938e494c9704b48a9aee90c, type: 3}
       propertyPath: turnCounter
       value: 
@@ -16257,6 +16271,14 @@ PrefabInstance:
       propertyPath: _levelCompletion
       value: 
       objectReference: {fileID: 1580713581}
+    - target: {fileID: 3002717154945415310, guid: 8926ac7e8938e494c9704b48a9aee90c, type: 3}
+      propertyPath: m_text
+      value: Maze with hourly rates
+      objectReference: {fileID: 0}
+    - target: {fileID: 3002717154945415310, guid: 8926ac7e8938e494c9704b48a9aee90c, type: 3}
+      propertyPath: m_fontSize
+      value: 18
+      objectReference: {fileID: 0}
     - target: {fileID: 7516700250201053245, guid: 8926ac7e8938e494c9704b48a9aee90c, type: 3}
       propertyPath: m_Name
       value: GameEnder

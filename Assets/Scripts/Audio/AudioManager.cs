@@ -19,6 +19,8 @@ public class AudioManager : MonoBehaviour
     public AudioClip dash;
     public AudioClip vitoria;
     public AudioClip gobrinaSofreDano;
+    public AudioClip quack;
+    public AudioClip hitLogo;   
 
     private void Awake()
     {
